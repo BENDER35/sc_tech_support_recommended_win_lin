@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+032c7d277398e046e089fc0a89ff3094b68b5dd54ef47969cbf212d5ebac6b61  sc_tech_support_recommended_win_lin_v1.0.0.zip
+84841d667ed4484d226f996ea98bf2864e9f8aec7de4625c24b2a74d08339cd1  install_tech_support_recommended.ps1
